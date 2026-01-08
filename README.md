@@ -9,7 +9,12 @@
 **Citizen Connect** is a web-based civic issue reporting and resolution platform designed to bridge the gap between citizens and local authorities. The platform enables users to report civic problems such as potholes, garbage, water issues, streetlight failures, etc., using images, geolocation, and structured issue categorization.
 
 The system ensures **transparency, accountability, and efficient grievance redressal** through real-time dashboards, role-based access, and data-driven insights.
+ 
 
+**live links**
+citizen dashboard: https://janvani-citizen.vercel.app/
+admin dashboard:
+https://janvani-admin.vercel.app/
 ---
 
 ## 🚀 Key Features
